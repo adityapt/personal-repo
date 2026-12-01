@@ -17,8 +17,8 @@ permalink: /publications/
 ## Working Papers
 
 - **The AI Delegation Blind Spot: Perceived Objectivity, Counterfactual Observability, and Persistent Error in Marketing Decisions.** Working paper.
-- **A Marketing Analytics Audit of How Storefront Cues Move AI Shopping Agents.** Working paper.
-- **A Synthetic Data Evaluation Paper (Actual Title Withheld for Review).** Working paper (Submitted to a Journal).
+- **A Marketing Analytics Audit of How Storefront Cues Move AI Shopping Agents.** Submitted paper (In Review).
+- **When Does Synthetic Data Augmentation Help Imbalanced Tabular Classification? Evidence from Marketing and Product Datasets.** Submitted paper (In Review at IEEE Access).
 
 ## Software (Package and Paper)
 
