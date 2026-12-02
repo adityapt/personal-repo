@@ -23,6 +23,7 @@ permalink: /talks-service/
 
 - **Program Committee Member and Reviewer**: 10th INFORMS Workshop on Data Science (2026), Institute for Operations Research and the Management Sciences (Jun to Nov 2026); reviewed two workshop papers in detail.
 - **Committee Member**: INFORMS Analytics+ Conference (2027)
+- **Editor**: PyopenSci (2027) [Committee](https://www.pyopensci.org/our-community/)
 
 <!-- TODO: confirm the exact official role title/dates for the Analytics+ 2027 committee before publishing (e.g. Program Committee vs. Organizing Committee), and add it to ORCID. -->
 
