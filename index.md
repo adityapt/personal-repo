@@ -3,7 +3,7 @@ layout: home
 title: Aditya Puttaparthi Tirumala
 ---
 
-Aditya leads marketing measurement and decision science at Zillow, setting the technical and strategic direction behind how the company measures and invests in marketing. He owns the enterprise capabilities spanning marketing mix modeling, causal inference, experimentation, optimization, and applied AI, with [DeepCausalMMM](/deepcausalmmm/) as his flagship research and open-source contribution.
+Aditya leads marketing measurement and decision science at Zillow, setting the technical and strategic direction behind how the company measures and invests in marketing. He owns the enterprise capabilities spanning marketing mix modeling, causal inference, experimentation, optimization, and applied AI, with [DeepCausalMMM](/deepcausalmmm/) as his recent open-source contribution.
 
 ## Selected work
 
