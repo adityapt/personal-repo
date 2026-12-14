@@ -1,0 +1,15 @@
+Z003 Medium Italic
+Copyright 2014 (URW)++ Design & Development.
+
+These font files are unmodified copies from the URW base-35 font collection.
+License: GNU Affero General Public License version 3, with the exception
+in Z003-LICENSE.txt. The full license is included as Z003-COPYING.txt.
+
+Upstream source: https://github.com/ArtifexSoftware/urw-base35-fonts
+Upstream revision: 3c0ba3b5687632dfc66526544a4e811fe0ec0cd9
+
+Included original files:
+Z003-MediumItalic.otf (OpenType font used by this website and the letterhead)
+Z003-MediumItalic.t1 (PostScript Type 1 font source)
+Z003-MediumItalic.afm (original font metrics)
+Z003-MediumItalic.ttf (original TrueType distribution)
