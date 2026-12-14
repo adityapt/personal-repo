@@ -9,6 +9,7 @@
   --hero-dark: #101826;
   --hero-paper: #F3EFE6;
   --measure: 42rem;
+  --signature: "Allura", "Apple Chancery", "URW Chancery L", cursive;
 }
 
 * { box-sizing: border-box; }
@@ -66,10 +67,11 @@ button:focus-visible {
   gap: 0.7rem;
   max-width: 100%;
   min-width: 0;
-  font-family: "Source Serif 4", serif;
-  font-weight: 600;
-  font-size: 1.05rem;
-  color: var(--ink);
+  font-family: var(--signature);
+  font-weight: 400;
+  font-size: clamp(1.65rem, 2.5vw, 1.9rem);
+  line-height: 1.1;
+  color: #164C53;
   text-decoration: none;
 }
 
@@ -114,7 +116,10 @@ button:focus-visible {
 
 .hero h1 {
   color: var(--hero-paper);
-  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  font-family: var(--signature);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 5vw, 4.25rem);
+  line-height: 1.1;
   margin: 0 0 0.4rem;
 }
 
