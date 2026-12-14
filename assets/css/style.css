@@ -1,9 +1,10 @@
 @font-face {
-  font-family: "Allura";
-  font-style: normal;
+  /* Original URW font, source and license: ../Z003-SOURCE.txt */
+  font-family: "Z003";
+  font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url("../allura-regular.ttf") format("truetype");
+  src: url("../Z003-MediumItalic.otf") format("opentype");
 }
 
 /* Tokens */
@@ -17,7 +18,7 @@
   --hero-dark: #101826;
   --hero-paper: #F3EFE6;
   --measure: 42rem;
-  --signature: "Allura", "Apple Chancery", "URW Chancery L", cursive;
+  --signature: "Z003", "Apple Chancery", "URW Chancery L", cursive;
 }
 
 * { box-sizing: border-box; }
@@ -76,6 +77,8 @@ button:focus-visible {
   max-width: 100%;
   min-width: 0;
   font-family: var(--signature);
+  font-style: italic;
+  font-synthesis: none;
   font-weight: 400;
   font-size: clamp(1.65rem, 2.5vw, 1.9rem);
   line-height: 1.1;
